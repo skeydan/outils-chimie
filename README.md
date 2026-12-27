@@ -232,9 +232,7 @@ orange for the donor (oxidised, or the acid giving a proton), blue for the
 acceptor (reduced, or the base). Colour never carries meaning alone: text
 labels, arrows and signs say the same thing.
 
-## Licence and credits
+## Source credits
 
-Code: MIT, see [LICENSE](LICENSE). Text, data tables and our own drawings:
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), unless
-stated otherwise. Third-party images keep their own licence as credited.
-The page has no photographs; its drawings are our own.
+Third-party images keep their own licence as credited.
+The page has no photographs; its drawings are original to this tool.

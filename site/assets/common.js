@@ -6,8 +6,8 @@ export const COMMON = {
   'nav.nomenclature': { en: 'Nomenclature of inorganic compounds', fr: 'Nomenclature des composés inorganiques' },
   'nav.biochimie': { en: 'Biochemistry', fr: 'Biochimie' },
   footer: {
-    en: 'Independent personal project. Texts and drawings are original; data come from the sources listed on each page.',
-    fr: 'Projet personnel indépendant. Textes et dessins originaux ; les données viennent des sources citées sur chaque page.',
+    en: 'Data come from the sources listed on each page.',
+    fr: 'Les données viennent des sources citées sur chaque page.',
   },
 };
 
